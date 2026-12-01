@@ -1,0 +1,90 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-background-color: #f1f5f2;
+    -fx-accent: #137547;
+    -fx-focus-color: #137547;
+    -fx-faint-focus-color: #13754720;
+}
+.label {
+    -fx-text-fill: #151916;
+}
+.login-background {
+    -fx-background-color: #0f3525;
+}
+.card, .balance-card {
+    -fx-background-color: white;
+    -fx-background-radius: 14px;
+    -fx-border-color: #d9e4dc;
+    -fx-border-radius: 14px;
+}
+.balance-card {
+    -fx-padding: 16px 20px;
+}
+.title {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+.section-title, .brand {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+.header {
+    -fx-padding: 14px 32px;
+    -fx-background-color: #151916;
+}
+.header .label {
+    -fx-text-fill: white;
+}
+.balance {
+    -fx-text-fill: #08663b;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+.muted {
+    -fx-text-fill: #43554a;
+}
+.error {
+    -fx-text-fill: #151916;
+    -fx-font-weight: bold;
+}
+.success {
+    -fx-text-fill: #08663b;
+}
+.button {
+    -fx-cursor: hand;
+    -fx-background-color: white;
+    -fx-border-color: #b9cbbf;
+    -fx-text-fill: #151916;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 14px;
+}
+.button:hover {
+    -fx-background-color: #e4f1e8;
+}
+.button:focused {
+    -fx-border-color: #137547;
+    -fx-border-width: 2px;
+    -fx-padding: 7px 13px;
+}
+.button.primary {
+    -fx-background-color: #137547;
+    -fx-text-fill: white;
+    -fx-border-color: #137547;
+    -fx-font-weight: bold;
+}
+.button.primary:hover, .button.primary:focused {
+    -fx-background-color: #0b5532;
+}
+.text-field, .combo-box {
+    -fx-pref-height: 36px;
+}
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #d9e4dc;
+}
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #e4f1e8;
+    -fx-pref-height: 34px;
+}

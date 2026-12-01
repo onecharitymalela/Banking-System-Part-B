@@ -1,0 +1,39 @@
+CSE202 Banking System
+Part B integration test report
+
+Environment
+Java 21, JavaFX 21.0.2 and H2 2.3.232. The JavaFX test ran on a
+headless Linux display. The test used a temporary H2 file.
+
+1. Authentication and permissions - PASS
+Registered TEST01 and signed in with its email and password. An incorrect
+password was rejected. A second customer could not deposit into TEST01's
+account. A teller could find TEST01, view its statement and change the
+branch. A customer could not change the branch.
+
+2. Opening and closing accounts - PASS
+Opened Savings, Investment and Cheque accounts for the same customer.
+Rejected Savings without an income source, Investment with BWP 499.99,
+and Cheque without an employer. Closed the zero-balance Cheque account
+and confirmed that it disappeared from the active account selector.
+
+3. Transactions - PASS
+Rejected a zero deposit, Savings withdrawal, Investment overdraft and
+transfer to an invalid account. The failed transfer left BWP 500.00 in
+Investment. Moved BWP 100.00 from Investment to Savings, leaving BWP
+400.00 and BWP 1,100.00 respectively before monthly interest.
+
+4. Monthly interest and persistence - PASS
+Reopened the database with the test clock set to 1 February 2026.
+January interest increased Savings to BWP 1,100.55 and Investment to
+BWP 420.00. Refreshing the accounts twice did not repeat the payment.
+The teller's branch change was still present after reopening the file.
+
+5. JavaFX to database integration - PASS
+Filled the JavaFX sign-in form and opened the dashboard. Selected the
+Savings account, opened the Deposit dialog and submitted BWP 25.00.
+The dashboard showed the new deposit in its history. Reopening the H2
+file confirmed the new Savings balance of BWP 1,125.55.
+
+Run BankingIntegrationTest.java to repeat these tests. Both PASS lines
+should appear in the console when all checks succeed.
